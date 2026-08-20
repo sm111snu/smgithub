@@ -1,0 +1,2 @@
+# smgithub
+my first repo.
